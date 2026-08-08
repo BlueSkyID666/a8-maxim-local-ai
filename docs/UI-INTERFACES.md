@@ -282,6 +282,33 @@ streamlit run app.py
 
 ## Desktop Applications
 
+### Orkas
+
+**Local-first desktop AI workforce with local model endpoint support**
+
+[GitHub](https://github.com/Orkas-AI/Orkas)
+
+#### Overview
+
+Orkas is an open-source desktop application where a Commander turns goals into plans and coordinates specialist agents through one chat. Conversations, files, agent configuration, project history, and knowledge material are stored locally by default.
+
+#### Local Model Path
+
+- **Compatible endpoints**: Connect an OpenAI-compatible local model endpoint.
+- **Multi-agent workflow**: Coordinate specialist agents in parallel or sequence from the desktop UI.
+- **Cross-platform**: Packaged releases are available for macOS and Windows; Linux can run from source.
+- **Provider choice**: Remote model providers are optional rather than required for the local-model path.
+
+#### Boundary
+
+Orkas is local-first, not exclusively offline. Requests sent to an optional remote model provider follow that provider's data path; a local model runtime and model weights must be installed separately for offline inference.
+
+#### Pricing
+
+**Free and Open Source** (MIT License)
+
+---
+
 ### Electron Templates
 
 Build cross-platform desktop apps with local AI:
